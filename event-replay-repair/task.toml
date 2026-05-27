@@ -1,0 +1,37 @@
+author_name = "Dhruvkumar Patel"
+author_email = "dhruvpatel2284@gmail.com"
+category = "event_sourcing"
+difficulty = "hard"
+tags = ["event-sourcing", "cqrs", "projections", "replay-engine", "debugging"]
+
+difficulty_explanation = "Requires identifying 4 interacting bugs across configuration parsing, event ordering, and projection computation. Bugs interact: fixing stream filtering changes which events are replayed affecting snapshot intervals and window aggregates."
+solution_explanation = "Fix whitespace stripping in config comma-split for active streams, correct config section reference for snapshot_interval, change window aggregate accumulation from addition to assignment (last-write-wins), and add stream_id to event sort tiebreaker."
+verification_explanation = "Tests validate output file existence (easy), stream ingestion and snapshot interval (medium), and window aggregate validity combined with deterministic event ordering (hard). Graduated difficulty ensures partial credit is possible."
+expert_time_estimate_hours = 3.0
+
+[task]
+name = "event-replay-repair"
+description = "Debug an event sourcing replay engine that ingests domain events from multiple streams, builds materialized projections through sequential replay, computes windowed aggregate snapshots, and produces deterministic event ordering. Four subtle defects in configuration parsing, snapshot computation, and replay ordering must be identified and fixed."
+
+[task.difficulty]
+level = "hard"
+reasoning = "Multiple interacting bugs spanning config parsing, aggregate math, and sort logic. The configuration space bug is non-obvious because the code appears correct. The window accumulation produces subtly inflated aggregate values. The sort tiebreaker only manifests with specific timestamp collisions across streams."
+
+[task.runtime]
+entrypoint = "python3 -m runtime.run_replay"
+language = "python"
+dependencies = "stdlib-only"
+
+[task.validator]
+command = "bash tests/test.sh"
+description = "Runs the replay engine then validates output with pytest checking file existence, stream filtering, snapshot intervals, window aggregates, and event ordering."
+
+[task.repair]
+command = "bash solution/solve.sh"
+description = "Patches config_loader.py (whitespace strip and section name), projection_engine.py (accumulation fix), and event_store.py (sort key), then re-runs the engine."
+
+[task.resources]
+timeout = 300
+cpu = 2
+memory = "2GB"
+disk = "1GB"

@@ -1,0 +1,19 @@
+[
+  {"event_id": "EVT-P001", "stream_id": "payments", "aggregate_id": "PAY-200", "seq": 1, "timestamp": "2024-03-01T09:00:30Z", "event_type": "created", "payload": {"amount": 250.00, "method": "card"}},
+  {"event_id": "EVT-P002", "stream_id": "payments", "aggregate_id": "PAY-201", "seq": 2, "timestamp": "2024-03-01T09:02:30Z", "event_type": "created", "payload": {"amount": 175.50, "method": "bank"}},
+  {"event_id": "EVT-P003", "stream_id": "payments", "aggregate_id": "PAY-200", "seq": 3, "timestamp": "2024-03-01T09:03:30Z", "event_type": "completed", "payload": {}},
+  {"event_id": "EVT-P004", "stream_id": "payments", "aggregate_id": "PAY-202", "seq": 4, "timestamp": "2024-03-01T09:04:30Z", "event_type": "created", "payload": {"amount": 420.00, "method": "card"}},
+  {"event_id": "EVT-P005", "stream_id": "payments", "aggregate_id": "PAY-201", "seq": 5, "timestamp": "2024-03-01T09:05:30Z", "event_type": "updated", "payload": {"delta": -10.00, "reason": "fee_waiver"}},
+  {"event_id": "EVT-P006", "stream_id": "payments", "aggregate_id": "PAY-203", "seq": 6, "timestamp": "2024-03-01T09:06:30Z", "event_type": "created", "payload": {"amount": 89.99, "method": "wallet"}},
+  {"event_id": "EVT-P007", "stream_id": "payments", "aggregate_id": "PAY-202", "seq": 7, "timestamp": "2024-03-01T09:07:30Z", "event_type": "updated", "payload": {"delta": 5.00, "reason": "processing_fee"}},
+  {"event_id": "EVT-P008", "stream_id": "payments", "aggregate_id": "PAY-204", "seq": 8, "timestamp": "2024-03-01T09:08:30Z", "event_type": "created", "payload": {"amount": 310.00, "method": "card"}},
+  {"event_id": "EVT-P009", "stream_id": "payments", "aggregate_id": "PAY-203", "seq": 9, "timestamp": "2024-03-01T09:09:30Z", "event_type": "cancelled", "payload": {"reason": "order_cancelled"}},
+  {"event_id": "EVT-P010", "stream_id": "payments", "aggregate_id": "PAY-202", "seq": 10, "timestamp": "2024-03-01T09:10:30Z", "event_type": "completed", "payload": {}},
+  {"event_id": "EVT-P011", "stream_id": "payments", "aggregate_id": "PAY-204", "seq": 11, "timestamp": "2024-03-01T09:11:30Z", "event_type": "updated", "payload": {"delta": 15.00, "reason": "tax"}},
+  {"event_id": "EVT-P012", "stream_id": "payments", "aggregate_id": "PAY-205", "seq": 12, "timestamp": "2024-03-01T09:12:30Z", "event_type": "created", "payload": {"amount": 560.00, "method": "bank"}},
+  {"event_id": "EVT-P013", "stream_id": "payments", "aggregate_id": "PAY-204", "seq": 13, "timestamp": "2024-03-01T09:13:30Z", "event_type": "completed", "payload": {}},
+  {"event_id": "EVT-P014", "stream_id": "payments", "aggregate_id": "PAY-205", "seq": 14, "timestamp": "2024-03-01T09:14:30Z", "event_type": "updated", "payload": {"delta": -30.00, "reason": "partial_refund"}},
+  {"event_id": "EVT-P015", "stream_id": "payments", "aggregate_id": "PAY-206", "seq": 15, "timestamp": "2024-03-01T09:15:30Z", "event_type": "created", "payload": {"amount": 145.00, "method": "card"}},
+  {"event_id": "EVT-P016", "stream_id": "payments", "aggregate_id": "PAY-205", "seq": 16, "timestamp": "2024-03-01T09:16:30Z", "event_type": "completed", "payload": {}},
+  {"event_id": "EVT-P017", "stream_id": "payments", "aggregate_id": "PAY-206", "seq": 17, "timestamp": "2024-03-01T10:00:00Z", "event_type": "updated", "payload": {"delta": 5.00, "reason": "surcharge"}}
+]
