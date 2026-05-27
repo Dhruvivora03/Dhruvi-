@@ -1,0 +1,39 @@
+[
+  {
+    "query_id": "Q1",
+    "type": "nearest",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "limit": 10
+  },
+  {
+    "query_id": "Q2",
+    "type": "nearest",
+    "lat": 47.3769,
+    "lon": 8.5417,
+    "limit": 10
+  },
+  {
+    "query_id": "Q3",
+    "type": "nearest",
+    "lat": 40.7128,
+    "lon": -74.0060,
+    "limit": 10
+  },
+  {
+    "query_id": "Q4",
+    "type": "range",
+    "min_lat": 48.8500,
+    "min_lon": 2.3400,
+    "max_lat": 48.8600,
+    "max_lon": 2.3600
+  },
+  {
+    "query_id": "Q5",
+    "type": "range",
+    "min_lat": 47.3740,
+    "min_lon": 8.5350,
+    "max_lat": 47.3800,
+    "max_lon": 8.5450
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {"poi_id": "A001", "name": "Central Library", "lat": 48.8566, "lon": 2.3522, "category": "education", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:00:00Z"},
+  {"poi_id": "A002", "name": "North Park", "lat": 48.8600, "lon": 2.3400, "category": "recreation", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:01:00Z"},
+  {"poi_id": "A003", "name": "East Market", "lat": 48.8530, "lon": 2.3600, "category": "commerce", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:02:00Z"},
+  {"poi_id": "A004", "name": "River Bridge", "lat": 48.8545, "lon": 2.3480, "category": "infrastructure", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:03:00Z"},
+  {"poi_id": "A005", "name": "City Hall", "lat": 48.8565, "lon": 2.3510, "category": "government", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:04:00Z"},
+  {"poi_id": "A006", "name": "South Clinic", "lat": 48.8490, "lon": 2.3550, "category": "health", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:05:00Z"},
+  {"poi_id": "A007", "name": "West School", "lat": 48.8570, "lon": 2.3380, "category": "education", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:06:00Z"},
+  {"poi_id": "A008", "name": "Train Station", "lat": 48.8610, "lon": 2.3490, "category": "transport", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:07:00Z"},
+  {"poi_id": "A009", "name": "Museum Plaza", "lat": 48.8555, "lon": 2.3530, "category": "culture", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:08:00Z"},
+  {"poi_id": "A010", "name": "Harbor View", "lat": 48.8520, "lon": 2.3450, "category": "tourism", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:09:00Z"},
+  {"poi_id": "A011", "name": "Tech Campus", "lat": 48.8580, "lon": 2.3560, "category": "business", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:10:00Z"},
+  {"poi_id": "A012", "name": "Old Cathedral", "lat": 48.8540, "lon": 2.3470, "category": "culture", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:11:00Z"},
+  {"poi_id": "A013", "name": "Sports Arena", "lat": 48.8620, "lon": 2.3420, "category": "recreation", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:12:00Z"},
+  {"poi_id": "A014", "name": "Lakeside Cafe", "lat": 48.8505, "lon": 2.3510, "category": "dining", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:13:00Z"},
+  {"poi_id": "A015", "name": "Research Lab", "lat": 48.8575, "lon": 2.3545, "category": "science", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:14:00Z"},
+  {"poi_id": "A016", "name": "Fire Station", "lat": 48.8592, "lon": 2.3465, "category": "emergency", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:15:00Z"},
+  {"poi_id": "A017", "name": "Botanical Garden", "lat": 48.8548, "lon": 2.3580, "category": "recreation", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:16:00Z"},
+  {"poi_id": "A018", "name": "Convention Center", "lat": 48.8560, "lon": 2.3440, "category": "business", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T08:17:00Z"},
+  {"poi_id": "A019", "name": "Waterfront Mall", "lat": 48.8515, "lon": 2.3500, "category": "commerce", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T09:00:00Z"},
+  {"poi_id": "A020", "name": "University Gate", "lat": 48.8588, "lon": 2.3525, "category": "education", "region_id": "alpha", "coord_system": "wgs84", "timestamp": "2024-01-15T09:00:00Z"}
+]

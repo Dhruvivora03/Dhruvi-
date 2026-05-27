@@ -1,0 +1,37 @@
+author_name = "Dhruvkumar Patel"
+author_email = "dhruvpatel2284@gmail.com"
+category = "spatial_indexing"
+difficulty = "hard"
+tags = ["spatial-index", "geospatial", "query-engine", "r-tree", "debugging"]
+
+difficulty_explanation = "Requires identifying 4 interacting bugs across configuration parsing, spatial computation, and query ordering logic. Bugs interact: fixing coordinate filtering changes which POIs are indexed affecting query results and tile statistics."
+solution_explanation = "Fix whitespace stripping in config comma-split, correct config section reference for distance threshold, change bounding box accumulation from addition to assignment, and add region_id to sort tiebreaker."
+verification_explanation = "Tests validate output structure (easy), coordinate system ingestion and distance threshold (medium), and tile bounding box validity combined with deterministic query ordering (hard). Graduated difficulty ensures partial credit is possible."
+expert_time_estimate_hours = 3.0
+
+[task]
+name = "spatial-index-repair"
+description = "Debug a tile-based spatial indexing engine that ingests geospatial POI data from multiple regions, builds a hierarchical index, and answers nearest-neighbor and range queries. Four subtle defects in configuration parsing, bounding box computation, and result ordering must be identified and fixed."
+
+[task.difficulty]
+level = "hard"
+reasoning = "Multiple interacting bugs spanning config parsing, spatial math, and sort logic. The configuration space bug is non-obvious because the code appears correct. The bounding box accumulation produces subtly wrong geographic coordinates. The sort tiebreaker only manifests with specific data patterns."
+
+[task.runtime]
+entrypoint = "python3 -m runtime.run_spatial"
+language = "python"
+dependencies = "stdlib-only"
+
+[task.validator]
+command = "bash tests/test.sh"
+description = "Runs the spatial engine then validates output with pytest checking file existence, structure, coordinate filtering, distance thresholds, tile bounds, and result ordering."
+
+[task.repair]
+command = "bash solution/solve.sh"
+description = "Patches config_loader.py (whitespace strip and section name), spatial_index.py (accumulation fix), and query_engine.py (sort key), then re-runs the engine."
+
+[task.resources]
+timeout = 300
+cpu = 2
+memory = "2GB"
+disk = "1GB"
