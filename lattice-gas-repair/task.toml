@@ -1,0 +1,35 @@
+author_name = "Dhruvkumar Patel"
+author_email = "dhruvpatel2284@gmail.com"
+category = "Scientific Computing & Numerics"
+difficulty = "hard"
+tags = ["lattice-gas", "particle-simulation", "vector-clocks", "partial-orders", "momentum-propagation", "phase-space-analysis"]
+difficulty_explanation = "Requires understanding vector clock semantics in the context of particle physics simulation, recognizing that a collision is an active event (not passive), distinguishing mathematical incomparability from equality in partial orders, and identifying that physical priority derives from logical state rather than temporal recency. The misleading comments actively defend each bug as a deliberate design choice."
+solution_explanation = "Three fixes: (1) momentum_engine.py — add self._momentum[self.particle_id] += 1 after the max-merge loop in apply_collide, because collisions generate kinetic energy; (2) phase_analyzer.py — replace bidirectional leq (equality) with negated dominance (incomparability) in trajectories_are_disjoint; (3) phase_analyzer.py — sort by sum of momentum vector components instead of last event sequence number in compute_evolution_priority."
+verification_explanation = "14 tests in 4 tiers: 6 structural tests always pass, 3 momentum state tests require fix 1, 3 phase classification tests require fixes 2+3, 2 consistency tests require all fixes simultaneously. NOP yields 8 pass / 6 fail. Oracle yields 14 pass / 0 fail."
+
+[task]
+name = "lattice-gas-repair"
+description = "Debug a lattice gas automaton momentum propagation simulation that incorrectly computes particle momentum vectors, misclassifies phase-space trajectory relationships, and produces wrong evolution priority ordering."
+
+[task.difficulty]
+level = "hard"
+reasoning = "The task involves three interrelated bugs hidden behind authoritative misleading comments. Bug 2 requires distinguishing between vector equality and incomparability in partial orders — a subtle mathematical distinction. The domain framing (particle physics) adds conceptual misdirection. All three bugs must be fixed for full correctness, and the cascading dependency between analyzer and report adds complexity."
+
+[task.runtime]
+entrypoint = "python3 /app/runtime/lattice_sim.py"
+language = "python"
+dependencies = "stdlib-only"
+
+[task.validator]
+command = "bash tests/test.sh"
+description = "Runs 14 pytest tests across 4 tiers validating structural integrity, momentum values, phase-space classification, and full system consistency."
+
+[task.repair]
+command = "bash solution/solve.sh"
+description = "Applies fixes to momentum_engine.py and phase_analyzer.py, then re-runs the simulation to produce correct outputs."
+
+[task.resources]
+timeout = 300
+cpu = 2
+memory = "2GB"
+disk = "1GB"

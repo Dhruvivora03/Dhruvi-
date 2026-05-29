@@ -1,0 +1,49 @@
+; Lattice Gas Automaton — Particle Momentum Propagation Trace
+; Simulation: 7-particle system with drift, scatter, and collision events
+; Format: SEQ -> PARTICLE_ID -> EVENT_TYPE -> DETAIL
+; Initial momentum base: 3 units per dimension
+001 -> particle_alpha -> DRIFT -> axis=x
+002 -> particle_beta -> DRIFT -> axis=y
+003 -> particle_gamma -> SCATTER -> axes=xy
+004 -> particle_delta -> DRIFT -> axis=z
+005 -> particle_epsilon -> SCATTER -> axes=xz
+006 -> particle_zeta -> DRIFT -> axis=x
+007 -> particle_eta -> DRIFT -> axis=y
+008 -> particle_alpha -> SCATTER -> axes=yz
+009 -> particle_alpha -> DRIFT -> axis=x
+010 -> particle_beta -> COLLIDE -> peer_momentum=particle_alpha:7;particle_beta:4;particle_gamma:3;particle_delta:3;particle_epsilon:3;particle_zeta:3;particle_eta:3
+011 -> particle_gamma -> DRIFT -> axis=z
+012 -> particle_alpha -> DRIFT -> axis=z
+013 -> particle_delta -> SCATTER -> axes=xy
+014 -> particle_epsilon -> DRIFT -> axis=y
+015 -> particle_zeta -> SCATTER -> axes=yz
+016 -> particle_eta -> SCATTER -> axes=xz
+017 -> particle_alpha -> COLLIDE -> peer_momentum=particle_alpha:8;particle_beta:5;particle_gamma:3;particle_delta:5;particle_epsilon:5;particle_zeta:3;particle_eta:3
+018 -> particle_beta -> DRIFT -> axis=x
+019 -> particle_gamma -> COLLIDE -> peer_momentum=particle_alpha:8;particle_beta:5;particle_gamma:4;particle_delta:5;particle_epsilon:5;particle_zeta:3;particle_eta:3
+020 -> particle_delta -> DRIFT -> axis=z
+021 -> particle_epsilon -> DRIFT -> axis=x
+022 -> particle_alpha -> DRIFT -> axis=y
+023 -> particle_zeta -> DRIFT -> axis=z
+024 -> particle_eta -> DRIFT -> axis=x
+025 -> particle_beta -> SCATTER -> axes=xz
+026 -> particle_gamma -> DRIFT -> axis=x
+027 -> particle_delta -> COLLIDE -> peer_momentum=particle_alpha:9;particle_beta:7;particle_gamma:5;particle_delta:6;particle_epsilon:5;particle_zeta:5;particle_eta:5
+028 -> particle_alpha -> SCATTER -> axes=xz
+029 -> particle_epsilon -> COLLIDE -> peer_momentum=particle_alpha:9;particle_beta:4;particle_gamma:4;particle_delta:5;particle_epsilon:6;particle_zeta:3;particle_eta:3
+030 -> particle_zeta -> DRIFT -> axis=x
+031 -> particle_eta -> SCATTER -> axes=yz
+032 -> particle_beta -> DRIFT -> axis=y
+033 -> particle_gamma -> SCATTER -> axes=yz
+034 -> particle_alpha -> DRIFT -> axis=x
+035 -> particle_delta -> DRIFT -> axis=x
+036 -> particle_epsilon -> DRIFT -> axis=z
+037 -> particle_zeta -> COLLIDE -> peer_momentum=particle_alpha:11;particle_beta:7;particle_gamma:5;particle_delta:7;particle_epsilon:6;particle_zeta:6;particle_eta:5
+038 -> particle_eta -> DRIFT -> axis=z
+039 -> particle_beta -> DRIFT -> axis=z
+040 -> particle_gamma -> DRIFT -> axis=y
+041 -> particle_alpha -> DRIFT -> axis=y
+042 -> particle_delta -> SCATTER -> axes=yz
+043 -> particle_epsilon -> SCATTER -> axes=xy
+044 -> particle_zeta -> DRIFT -> axis=y
+045 -> particle_eta -> COLLIDE -> peer_momentum=particle_alpha:12;particle_beta:8;particle_gamma:6;particle_delta:8;particle_epsilon:8;particle_zeta:7;particle_eta:7
